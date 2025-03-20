@@ -1,3 +1,4 @@
+...dot
 digraph git_basics {
 	graph [
 		label = "Basic git concepts and operations\n\n"
@@ -125,3 +126,4 @@ digraph git_basics {
 		color="#00000088"
 	]
 }
+...
